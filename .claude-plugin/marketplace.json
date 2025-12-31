@@ -1,0 +1,42 @@
+{
+  "name": "hyusap",
+  "displayName": "Ayush's Plugins",
+  "description": "Personal plugin marketplace featuring nodcode and other experimental Claude Code plugins by Ayush Paul",
+  "version": "1.0.0",
+  "owner": {
+    "name": "hyusap"
+  },
+  "author": {
+    "name": "Ayush Paul",
+    "url": "https://github.com/hyusap"
+  },
+  "homepage": "https://github.com/hyusap/cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hyusap/cc.git"
+  },
+  "plugins": [
+    {
+      "name": "nodcode",
+      "description": "Hands-free yes/no interactions for Claude Code using AirPods head gestures",
+      "version": "1.0.0",
+      "author": {
+        "name": "hyusap",
+        "url": "https://github.com/hyusap"
+      },
+      "homepage": "https://github.com/hyusap/nodcode",
+      "source": {
+        "source": "github",
+        "repo": "hyusap/nodcode"
+      },
+      "keywords": [
+        "airpods",
+        "gestures",
+        "accessibility",
+        "hands-free",
+        "permissions",
+        "bobble"
+      ]
+    }
+  ]
+}
